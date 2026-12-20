@@ -174,6 +174,7 @@ Please see this [google sheet](https://docs.google.com/spreadsheets/d/1zjcww1w0v
 | [Rivet](https://github.com/Ironclad/rivet) | Ironclad | A visual builder to design and deploy AI agent workflows. | [![GitHub Repo stars](https://img.shields.io/github/stars/Ironclad/rivet?style=flat-square&color=purple)](https://github.com/Ironclad/rivet) | [![GitHub followers](https://img.shields.io/github/followers/Ironclad?style=flat-square&color=teal)](https://github.com/Ironclad) |
 | [PySpur](https://github.com/PySpur-Dev/pyspur) | PySpur-Dev | A tool to build and visualize AI agents seamlessly. | [![GitHub Repo stars](https://img.shields.io/github/stars/PySpur-Dev/pyspur?style=flat-square&color=purple)](https://github.com/PySpur-Dev/pyspur) | [![GitHub followers](https://img.shields.io/github/followers/PySpur-Dev?style=flat-square&color=teal)](https://github.com/PySpur-Dev) |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | FlowiseAI | A no‑code, visual platform for designing AI agent workflows. | [![GitHub Repo stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=flat-square&color=purple)](https://github.com/FlowiseAI/Flowise) | [![GitHub followers](https://img.shields.io/github/followers/FlowiseAI?style=flat-square&color=teal)](https://github.com/FlowiseAI) |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ### 💬 Model Call Pricing for agent systems (Text-only (2000 tokens in, 100 token out), Flat Rate)
 
