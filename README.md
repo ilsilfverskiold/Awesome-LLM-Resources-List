@@ -91,6 +91,7 @@ It goes without saying that these platforms can usually do more than LLM serving
 | [RunPod](https://www.runpod.io/)              | None                     | ❌                | [![GitHub followers](https://img.shields.io/github/followers/runpod?style=flat-square&color=teal)](https://github.com/runpod) |
 | [Paperspace](https://www.paperspace.com/)     | Fine-tuning              | ✅                | [![GitHub followers](https://img.shields.io/github/followers/Paperspace?style=flat-square&color=teal)](https://github.com/Paperspace) |
 | [Colab](https://colab.research.google.com/)   | Small models only        | ✅                | [![GitHub followers](https://img.shields.io/github/followers/googlecolab?style=flat-square&color=teal)](https://github.com/googlecolab) |
+| [Apidly Cloud](https://apidly.com/)           | Jupyter, ComfyUI         | ✅                | [![GitHub followers](https://img.shields.io/github/followers/apidly-ltd?style=flat-square&color=teal)](https://github.com/apidly-ltd) |
 
 
 ### Fine-Tuning with No-Code UI
